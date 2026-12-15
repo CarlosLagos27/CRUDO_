@@ -39,6 +39,17 @@ export default function Inicio() {
           </div>
         </section>
 
+        <section className="section reel">
+          <div className="wrap reel__grid">
+            <div data-rv>
+              <Title>Clínica Da Vinci en redes</Title>
+              <p className="lead reel__lead">El reel que hicimos para la clínica. Dale play, con sonido.</p>
+              <Link className="btn btn--line" href="/proyectos/#da-vinci">Ver el proyecto</Link>
+            </div>
+            <video className="reel__video" src="/proyectos/da-vinci/reel.mp4#t=1" controls playsInline preload="metadata" aria-label="Reel de Clínica Dental Da Vinci" />
+          </div>
+        </section>
+
         <section className="section">
           <div className="wrap">
             <span data-rv><SectionLabel>( 01 ) Servicios</SectionLabel></span>

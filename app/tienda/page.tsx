@@ -63,8 +63,7 @@ export default function Tienda() {
                 <article className="product product--ebook" key={p.name}>
                   <div className="product__img"><img src={p.img} alt={p.alt} loading="lazy" decoding="async" /></div>
                   <h3 className="product__t">{p.name}</h3>
-                  <s className="product__old">{p.old}</s>
-                  <p className="product__now"><b>{p.price}</b><span>{p.off}</span></p>
+                                    <p className="product__now"><b>{p.price}</b></p>
                   <a href={p.href} className="btn btn--cream" target="_blank" rel="noopener noreferrer">Comprar ↗</a>
                 </article>
               ))}

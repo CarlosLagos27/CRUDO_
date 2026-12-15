@@ -1,5 +1,5 @@
 // Optimiza el material de /design/Mailclub (PNG con transparencia) a WebP y genera lib/mailclub-media.json.
-// Uso: node scripts/build-mailclub.mjs  (necesita ../design/Mailclub; el resultado se versiona en public/mailclub)
+// Uso: node scripts/build-mailclub.mjs  (originales en Drive: MAILCLUB_SRC="<SANTI Y CRUDO>/Mail Club"; el resultado se versiona en public/mailclub)
 import sharp from 'sharp';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -7,6 +7,7 @@ import path from 'node:path';
 const SRC = path.resolve(process.env.MAILCLUB_SRC || '../design/Mailclub');
 const OUT = path.resolve('public/mailclub');
 const MANIFEST = path.resolve('lib/mailclub-media.json');
+if (!fs.existsSync(SRC)) throw new Error(`No existe la carpeta de originales: ${SRC}. Los originales están en Drive; definí MAILCLUB_SRC.`);
 
 /** Capas del sobre: mismo lienzo 2400×3000 en las cuatro, así que se superponen sin ajustes. */
 const LAYERS = { closed: '0_sobre_cerrado', back: '1_sobre_atras', content: '2_contenido', front: '3_sobre_frente' };

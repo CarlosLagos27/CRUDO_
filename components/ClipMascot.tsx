@@ -38,7 +38,7 @@ const KONAMI = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'Ar
 const sleep = (ms: number) => new Promise<void>((r) => window.setTimeout(r, ms));
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 
-/** Dónde se para Clippy para acompañar a un elemento: sobre su borde superior, o colgada debajo si está muy arriba. */
+/** Dónde se para Clipsy para acompañar a un elemento: sobre su borde superior, o colgada debajo si está muy arriba. */
 function perchPoint(el: HTMLElement, where?: 'below' | 'on'): Pt | null {
   const r = el.getBoundingClientRect();
   const d = document.documentElement;
@@ -49,7 +49,7 @@ function perchPoint(el: HTMLElement, where?: 'below' | 'on'): Pt | null {
 }
 
 /**
- * Clippy, la mascota. Vive en el borde de la pantalla y asoma en algunas secciones. Tiene:
+ * Clipsy, la mascota. Vive en el borde de la pantalla y asoma en algunas secciones. Tiene:
  *  - cuerpo con estirar y aplastar, y cara con boca y varias expresiones;
  *  - globos de texto ordenados en una cola (uno a la vez, con tiempo de lectura);
  *  - desplazamientos a saltos hasta un elemento (recorrido guiado y señalar el "Hablemos");
@@ -943,7 +943,7 @@ export default function ClipMascot() {
                 onPointerUp={onUp}
                 onPointerCancel={onUp}
               >
-                {/* el globo sigue a Clippy (sube, baja, se balancea con ella) pero se mantiene horizontal: el contenedor cancela su giro */}
+                {/* el globo sigue a Clipsy (sube, baja, se balancea con ella) pero se mantiene horizontal: el contenedor cancela su giro */}
                 <div className="mascot__sayw" ref={sayW}>
                   <div className="mascot__say" data-on={say.on ? '1' : '0'}>{say.text}</div>
                 </div>
@@ -1014,15 +1014,15 @@ export default function ClipMascot() {
         </div>
       </div>
 
-      {/* ajustes: siempre disponibles, aunque Clippy esté escondida */}
+      {/* ajustes: siempre disponibles, aunque Clipsy esté escondida */}
       <div className="cl-ctl" data-open={panel ? '1' : '0'} data-off={prefs.hidden ? '1' : '0'}>
-        <button type="button" className="cl-ctl__btn" aria-label="Ajustes de Clippy" aria-expanded={panel} onClick={() => setPanel((p) => !p)}>
+        <button type="button" className="cl-ctl__btn" aria-label="Ajustes de Clipsy" aria-expanded={panel} onClick={() => setPanel((p) => !p)}>
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.5 5.5v12a4.5 4.5 0 0 0 9 0v-11a3 3 0 0 0-6 0v8a1.8 1.8 0 0 0 3.6 0v-5" /></svg>
         </button>
         {panel && (
-          <div className="cl-ctl__panel" role="group" aria-label="Ajustes de Clippy">
-            <p className="cl-ctl__t">Clippy</p>
-            <label className="cl-sw"><input type="checkbox" checked={!prefs.hidden} onChange={(e) => toggleHidden(!e.target.checked)} /><span className="cl-sw__k" aria-hidden="true" />Mostrar a Clippy</label>
+          <div className="cl-ctl__panel" role="group" aria-label="Ajustes de Clipsy">
+            <p className="cl-ctl__t">Clipsy</p>
+            <label className="cl-sw"><input type="checkbox" checked={!prefs.hidden} onChange={(e) => toggleHidden(!e.target.checked)} /><span className="cl-sw__k" aria-hidden="true" />Mostrar a Clipsy</label>
             <label className="cl-sw"><input type="checkbox" checked={!prefs.quiet} onChange={(e) => toggleQuiet(!e.target.checked)} /><span className="cl-sw__k" aria-hidden="true" />Globos de texto</label>
             <label className="cl-sw"><input type="checkbox" checked={prefs.sound} onChange={(e) => toggleSound(e.target.checked)} /><span className="cl-sw__k" aria-hidden="true" />Sonido</label>
             <button type="button" className="cl-ctl__go" disabled={prefs.hidden} onClick={() => (touring ? stopTour() : void startTour())}>

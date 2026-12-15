@@ -1,6 +1,9 @@
 import media from './projects-media.json';
 
 export const MAIL = 'agencycrudo@gmail.com';
+export const PHONE_LABEL = '+54 9 11 5868-9218';
+export const PHONE_TEL = 'tel:+5491158689218';
+export const WHATSAPP = `https://wa.me/5491158689218?text=${encodeURIComponent('Hola Crudo_, tengo una idea en crudo.')}`;
 export const INSTAGRAM = 'https://www.instagram.com/agenciacrudo_/';
 export const TIKTOK = 'https://www.tiktok.com/@agenciacrudo_';
 
@@ -32,9 +35,9 @@ export const PACKS: { name: string; desc: string; items?: string[]; red?: boolea
 
 /** Productos digitales de la tienda (ebooks). Fotos en /public/tienda, con el mismo rojo de fondo de la sección. */
 export const DIGITALES = [
-  { name: 'Guía CM desde casa + Planner mensual', href: 'https://mpago.la/2ygE6Pv', old: '$60.000', price: '$30.000', off: '50% OFF', img: '/tienda/combo-community-manager.webp', alt: 'Los dos libros juntos con un sello que dice: lleva los dos por $30.000' },
-  { name: 'Planner mensual para Community Managers', href: 'https://mpago.la/2EHntvY', old: '$25.000', price: '$19.990', off: '20% OFF', img: '/tienda/planner-community-managers.webp', alt: 'Libro Planner mensual para Community Managers, by Crudo_' },
-  { name: 'Guía del Community Manager desde casa', href: 'https://mpago.la/34i9sU2', old: '$45.000', price: '$39.990', off: '11% OFF', img: '/tienda/guia-community-manager.webp', alt: 'Libro Community Manager desde casa, by Crudo_' },
+  { name: 'Guía CM desde casa + Planner mensual', href: 'https://mpago.la/2ygE6Pv', price: 'USD 25', img: '/tienda/combo-community-manager.webp', alt: 'Los dos libros juntos con un sello que dice: lleva los dos' },
+  { name: 'Planner mensual para Community Managers', href: 'https://mpago.la/2EHntvY', price: 'USD 18', img: '/tienda/planner-community-managers.webp', alt: 'Libro Planner mensual para Community Managers, by Crudo_' },
+  { name: 'Guía del Community Manager desde casa', href: 'https://mpago.la/34i9sU2', price: 'USD 30', img: '/tienda/guia-community-manager.webp', alt: 'Libro Community Manager desde casa, by Crudo_' },
 ];
 
 export const STEPS = [
@@ -116,12 +119,12 @@ export const PROJECTS: Project[] = [
     n: '06', slug: 'malcriada', cliente: 'Malcriada', rubro: 'Cafetería y pastelería', servicios: ['Audiovisual'],
     desc: 'Una sesión de fotos para que la torta de zanahoria se luzca. Luz de ventana, neón y café con leche, con la gente del lugar como parte de la escena.',
     entregables: ['Fotografía gastronómica', 'Retratos en el local', 'Edición y color'],
-    bg: '#f2b9a6', ink: '#111111', accent: '#a33b21',
+    bg: '#f2b9a6', ink: '#111111', accent: '#480a0b',
   },
   {
-    n: '07', slug: 'da-vinci', cliente: 'Clínica Dental Da Vinci', rubro: 'Odontología', servicios: ['Branding'],
+    n: '07', slug: 'da-vinci', cliente: 'Clínica Dental Da Vinci', rubro: 'Odontología', servicios: ['Branding', 'Social media'],
     desc: 'Una muela que lleva adentro al Hombre de Vitruvio. Trazo fino, azul marino y una tipografía sobria para una clínica que combina precisión y arte.',
-    entregables: ['Isotipo y logotipo', 'Variantes en positivo y negativo', 'Guía de marca'],
+    entregables: ['Isotipo y logotipo', 'Variantes en positivo y negativo', 'Guía de marca', 'Contenido para redes', 'Reel'],
     bg: '#2a3255', ink: '#eff2f7', accent: '#9fb4ff', palette: ['#2a3255', '#eff2f7'], coverBg: '#2a3255', long: true,
   },
   {
