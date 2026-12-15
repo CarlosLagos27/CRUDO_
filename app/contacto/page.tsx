@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ContactForm from '@/components/ContactForm';
+import PhoneContact from '@/components/PhoneContact';
 import { INSTAGRAM, MAIL, TIKTOK } from '@/lib/data';
 
 export const metadata: Metadata = { title: 'Contacto' };
@@ -14,6 +15,7 @@ export default function Contacto() {
         <section className="wrap page-hero">
           <h1 className="display">¿Tenés una idea en crudo<span className="dot">?</span></h1>
           <p className="lead" style={{ marginTop: 'var(--space-4)' }}>Contanos. Lo armamos juntas.</p>
+          <PhoneContact />
         </section>
 
         <section className="section">

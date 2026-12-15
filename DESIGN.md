@@ -2,7 +2,7 @@
 name: Crudo_
 description: Agencia creativa argento-colombiana. Tus ideas en su estado más crudo, reveladas.
 colors:
-  terracotta-red: "#a33b21"
+  burgundy-red: "#480a0b"
   darkroom-brown: "#57433c"
   safelight-cream: "#faf8d6"
   proof-blue: "#b1d1e1"
@@ -13,33 +13,32 @@ colors:
   hairline-grey: "#dddddd"
   paper-grey: "#f3f3f1"
   paper-white: "#ffffff"
-  developer-salmon: "#f2b9a6"
 typography:
   display:
-    fontFamily: "Archivo, Satoshi, sans-serif"
+    fontFamily: "Inter Tight, sans-serif"
     fontSize: "clamp(64px, 14vw, 200px)"
     fontWeight: 900
     lineHeight: 0.84
     letterSpacing: "-0.05em"
   headline:
-    fontFamily: "Archivo, Satoshi, sans-serif"
+    fontFamily: "Inter Tight, sans-serif"
     fontSize: "clamp(56px, 7.2vw, 104px)"
     fontWeight: 500
     lineHeight: 1
     letterSpacing: "-0.05em"
   title:
-    fontFamily: "Archivo, Satoshi, sans-serif"
+    fontFamily: "Inter Tight, sans-serif"
     fontSize: "32px"
     fontWeight: 800
     lineHeight: 1.15
     letterSpacing: "-0.03em"
   body:
-    fontFamily: "Archivo, Helvetica Neue, Helvetica, Arial, sans-serif"
+    fontFamily: "Inter Tight, sans-serif"
     fontSize: "15px"
     fontWeight: 400
     lineHeight: 1.55
   body-lg:
-    fontFamily: "Archivo, Helvetica Neue, Helvetica, Arial, sans-serif"
+    fontFamily: "Inter Tight, sans-serif"
     fontSize: "17px"
     fontWeight: 400
     lineHeight: 1.6
@@ -83,10 +82,10 @@ components:
     height: "44px"
     padding: "0 22px"
   button-ink-hover:
-    backgroundColor: "{colors.terracotta-red}"
+    backgroundColor: "{colors.burgundy-red}"
     textColor: "{colors.paper-white}"
   button-red:
-    backgroundColor: "{colors.terracotta-red}"
+    backgroundColor: "{colors.burgundy-red}"
     textColor: "{colors.paper-white}"
     rounded: "{rounded.pill}"
     height: "44px"
@@ -138,12 +137,12 @@ components:
     rounded: "{rounded.lg}"
     padding: "24px"
   pack-red:
-    backgroundColor: "{colors.terracotta-red}"
+    backgroundColor: "{colors.burgundy-red}"
     textColor: "{colors.paper-white}"
     rounded: "{rounded.lg}"
     padding: "24px"
   float-card:
-    backgroundColor: "{colors.terracotta-red}"
+    backgroundColor: "{colors.burgundy-red}"
     textColor: "{colors.paper-white}"
     width: "300px"
     padding: "22px"
@@ -152,7 +151,7 @@ components:
     textColor: "{colors.safelight-cream}"
     rounded: "{rounded.chapter}"
   chapter-red:
-    backgroundColor: "{colors.terracotta-red}"
+    backgroundColor: "{colors.burgundy-red}"
     textColor: "{colors.safelight-cream}"
     rounded: "{rounded.chapter}"
   chapter-blue:
@@ -184,7 +183,7 @@ La densidad es alta en el titular y baja en todo lo demás: mucho aire, una sola
 - Titulares en mayúscula, peso 900, tracking de −0.05em, interlineado casi pegado (0.84–0.92).
 - Fotos reales dentro de paréntesis tipográficos, que reemplazan a los íconos y a la ilustración genérica.
 - Capítulos de color a sangre con esquinas superiores de 40px que se montan como hojas.
-- Acentos en serif itálica (Instrument Serif) en rojo terracota, y etiquetas en mono mayúscula entre paréntesis.
+- Acentos en serif itálica (Instrument Serif) en rojo borgoña, y etiquetas en mono mayúscula entre paréntesis.
 - Todo aparece de a una sección por vez: blur que se aclara, como un revelado.
 
 ## Colors
@@ -192,7 +191,7 @@ La densidad es alta en el titular y baja en todo lo demás: mucho aire, una sola
 Una paleta de cuatro campos cálidos sobre blanco y tinta. Un solo rojo carga el peso de marca; el resto son climas de capítulo.
 
 ### Primary
-- **Rojo Terracota** (#a33b21): el color de marca. Botones principales, el guion bajo del logotipo, números de servicio, acentos en serif itálica, selección de texto, scrollbar, foco y la tarjeta flotante. Se usa como acento sobre claro y como campo pleno en capítulos y packs destacados.
+- **Rojo Borgoña** (#480a0b): el color de marca. Botones principales, el guion bajo del logotipo, números de servicio, acentos en serif itálica, selección de texto, scrollbar, foco y la tarjeta flotante. Se usa como acento sobre claro y como campo pleno en capítulos y packs destacados.
 
 ### Secondary
 - **Marrón Cuarto Oscuro** (#57433c): capítulo oscuro "Revelá tu idea" y proceso. Es el fondo donde la foto RAW se enciende. Texto sobre él en crema, nunca en blanco puro.
@@ -207,18 +206,18 @@ Una paleta de cuatro campos cálidos sobre blanco y tinta. Un solo rojo carga el
 - **Gris Línea** (#dddddd): separadores finos entre filas.
 - **Gris Papel** (#f3f3f1): fondo de hover en tablas y la palabra gigante "crudo" detrás del hero.
 - **Blanco Papel** (#ffffff): fondo base.
-- **Salmón Revelador** (#f2b9a6): versión clara del rojo, solo para acentos sobre el marrón (donde el rojo pierde contraste).
+- **Acento sobre oscuro:** sobre marrón, negro y borgoña el borgoña no se lee; el acento ahí es Azul Prueba (#b1d1e1).
 
 ### Named Rules
-**La Regla del Un Solo Rojo.** El rojo terracota es el único color de acción. Ninguna otra tonalidad cálida actúa como botón o enlace; crema, azul y marrón son siempre fondo.
+**La Regla del Un Solo Rojo.** El rojo borgoña es el único color de acción. Ninguna otra tonalidad cálida actúa como botón o enlace; crema, azul y marrón son siempre fondo.
 **La Regla del Capítulo.** Un capítulo es un campo de color pleno a sangre, no una tarjeta con fondo. No se mezclan dos colores de capítulo dentro de la misma sección.
 **La Regla del Crema.** Sobre marrón y rojo el texto es crema (#faf8d6), no blanco; el blanco puro se reserva para botones sobre rojo y para el footer.
 
 ## Typography
 
-**Display Font:** Archivo (con Satoshi como fuente definitiva prevista; Archivo es reemplazo provisorio)
-**Body Font:** Archivo (con Helvetica Neue, Helvetica, Arial)
-**Serif Accent:** Instrument Serif, itálica
+**Display Font:** Inter Tight (SIL OFL)
+**Body Font:** Inter Tight (SIL OFL)
+**Serif Accent:** Instrument Serif itálica (SIL OFL). La guía pide Helvetica Neue y Awesome Serif: no usarlas en la web sin licencia
 **Label/Mono Font:** JetBrains Mono
 
 **Character:** Una sans geométrica pesada y compacta que grita, contra una serif itálica de acento que susurra, más una mono de etiquetas que suena a hoja de contactos. La tensión entre las tres es la voz de la marca.
@@ -261,7 +260,7 @@ Mezcla deliberada de dos lenguajes: **pastillas totales** (999px) para todo lo q
 
 ### Buttons
 - **Shape:** pastilla completa (999px), 44px de alto, 22px de relleno lateral.
-- **Primary (ink):** fondo tinta, texto blanco, Archivo 800 15px. Hover a rojo con borde rojo, transición de 0.35s.
+- **Primary (ink):** fondo tinta, texto blanco, Inter Tight 800 15px. Hover a rojo con borde rojo, transición de 0.35s.
 - **Red:** fondo rojo; hover invierte a tinta.
 - **Line:** transparente con borde tinta; hover rellena de tinta.
 - **Light:** transparente con borde y texto blancos (o crema sobre rojo); hover rellena de blanco/crema con texto rojo. Sobre rojo el hover se oscurece en vez de aclararse.
@@ -287,7 +286,7 @@ Mezcla deliberada de dos lenguajes: **pastillas totales** (999px) para todo lo q
 Tarjeta roja de 300px con sombra Float y un clip decorativo. Se pliega a 150px con un panel que se despliega con `grid-template-rows`. Foco en crema.
 
 ### El Clip (componente de firma)
-El botón de "Revelá tu idea". Es un alambre de tres piezas de borde en CSS (lazo grande, arco, lazo chico), 56 × 150px, con puntas libres redondeadas y rotación de 30°. Es un `label` sobre un checkbox oculto: el estado lo lleva `:has(:checked)`, sin JavaScript. Al activarse se levanta, gira a 6° y pasa de crema a rojo, mientras un círculo de color se abre desde su posición y las métricas de engagement (Alcance, Interacciones, Guardados, Clics al perfil) cuentan de negativo a positivo, de salmón a crema. En reposo da un tironcito periódico y un cursor animado le hace clic para invitar a pulsar.
+El botón de "Revelá tu idea". Es un alambre de tres piezas de borde en CSS (lazo grande, arco, lazo chico), 56 × 150px, con puntas libres redondeadas y rotación de 30°. Es un `label` sobre un checkbox oculto: el estado lo lleva `:has(:checked)`, sin JavaScript. Al activarse se levanta, gira a 6° y pasa de crema a rojo, mientras un círculo de color se abre desde su posición y las métricas de engagement (Alcance, Interacciones, Guardados, Clics al perfil) cuentan de negativo a positivo, de azul a crema. En reposo da un tironcito periódico y un cursor animado le hace clic para invitar a pulsar.
 
 ### Capítulos de color
 Sección a sangre con color pleno, `margin-top: −40px` y esquinas superiores de 40px. Entran con clip-path y desenfoque que se aclara al hacer scroll, una sección por vez.
@@ -295,7 +294,7 @@ Sección a sangre con color pleno, `margin-top: −40px` y esquinas superiores d
 ## Do's and Don'ts
 
 ### Do:
-- **Do** usar el rojo terracota (#a33b21) como único color de acción, y dejar el crema, azul y marrón como campos de fondo.
+- **Do** usar el rojo borgoña (#480a0b) como único color de acción, y dejar el crema, azul y marrón como campos de fondo.
 - **Do** escribir titulares en mayúscula, peso 900, con tracking −0.05em y una sola idea por línea.
 - **Do** meter fotos reales dentro de paréntesis tipográficos antes que ilustraciones o íconos.
 - **Do** etiquetar secciones con mono en mayúscula entre paréntesis: `( 02 ) Packs`.

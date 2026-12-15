@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { PROJECTS, PROJECT_MEDIA, SERVICES, type Project, type ProjectImage } from '@/lib/data';
 import Lightbox from '@/components/Lightbox';
+import { GALLERY_SETS, type GallerySet } from '@/lib/gallery-sets';
 import AutoVideo from '@/components/AutoVideo';
 import VideoLightbox from '@/components/VideoLightbox';
 
@@ -25,12 +26,24 @@ function readable(hex: string) {
   return lum > 0.6 ? '#111111' : '#ffffff';
 }
 
-/** Todas las imágenes visibles de un caso, en orden: portada, galería y tira de historias. */
-function itemsOf(p: Project): { all: ProjectImage[]; main: ProjectImage[]; stories: ProjectImage[]; offMain: number; offStories: number } {
+/** Piezas agrupadas según GALLERY_SETS; lo que no esté listado cae en un último grupo. */
+function setsOf(slug: string, main: ProjectImage[]): (GallerySet & { images: ProjectImage[] })[] {
+  const byNum = new Map(main.map((g) => [Number(g.src.match(/(\d+)\.webp$/)?.[1]), g]));
+  const sets = (GALLERY_SETS[slug] ?? []).map((set) => ({
+    ...set,
+    images: set.items.flatMap((n) => { const g = byNum.get(n); byNum.delete(n); return g ? [g] : []; }),
+  }));
+  if (byNum.size) sets.push({ label: sets.length ? 'Más piezas' : '', items: [], images: [...byNum.values()] });
+  return sets.filter((set) => set.images.length);
+}
+
+/** Todas las imágenes visibles de un caso, en el orden en que se ven: portada, grupos de la galería y tira de historias. */
+function itemsOf(p: Project) {
   const m = PROJECT_MEDIA[p.slug];
-  const main = m.gallery.filter((g) => g.group !== 'stories');
+  const sets = setsOf(p.slug, m.gallery.filter((g) => g.group !== 'stories'));
+  const main = sets.flatMap((set) => set.images);
   const stories = m.gallery.filter((g) => g.group === 'stories');
-  return { all: [m.cover, ...main, ...stories], main, stories, offMain: 1, offStories: 1 + main.length };
+  return { all: [m.cover, ...main, ...stories], sets, main, stories, offMain: 1, offStories: 1 + main.length };
 }
 
 /**
@@ -297,11 +310,11 @@ export default function ProjectsList() {
 
       {PROJECTS.map((p) => {
         const m = PROJECT_MEDIA[p.slug];
-        const { main, stories, offMain, offStories } = itemsOf(p);
+        const { sets, stories, offMain, offStories } = itemsOf(p);
         const vars = css({ '--pj-bg': p.bg, '--pj-ink': p.ink, '--pj-accent': p.accent, '--k': Math.max(0, shown.indexOf(p)) });
         const hasVideo = !!m.video;
         const nStory = stories.length + (hasVideo ? 1 : 0);
-        const count = main.length + nStory;
+        const count = sets.reduce((n, set) => n + set.images.length, 0) + nStory;
         const on = isOpen(p.slug);
         return (
           <section key={p.slug} id={p.slug} hidden={gone(p) || sel !== p.slug} data-phase={phase[p.slug] || undefined} data-sec className="chapter pj" style={vars} aria-label={p.cliente}>
@@ -353,20 +366,28 @@ export default function ProjectsList() {
                 </div>
               )}
 
-              <div className="pj__gal">
-                {main.map((g, i) => (
-                  <button
-                    key={g.src}
-                    type="button"
-                    className="pj__tile"
-                    style={css({ '--i': i % 3 })}
-                    onClick={() => open(p, offMain + i)}
-                    aria-label={`Ampliar: ${g.alt}`}
-                  >
-                    <img src={g.src} alt={g.alt} width={g.w} height={g.h} loading="lazy" decoding="async" draggable={false} />
-                  </button>
-                ))}
-              </div>
+              {sets.map((set, k) => {
+                const before = sets.slice(0, k).reduce((n, x) => n + x.images.length, 0);
+                return (
+                  <div className="pj__set" key={set.label}>
+                    {set.label && <span className="label pj__sub">{set.label}</span>}
+                    <div className={set.logos ? `pj__logos${set.contain ? ' pj__logos--contain' : ''}` : set.rows ? 'pj__rows' : 'pj__gal'} style={set.logos ? css({ '--n': set.images.length }) : undefined}>
+                      {set.images.map((g, i) => (
+                        <button
+                          key={g.src}
+                          type="button"
+                          className="pj__tile"
+                          style={css({ '--i': i % 3, background: set.bg?.[Number(g.src.match(/(\d+)\.webp$/)?.[1])] ?? '' })}
+                          onClick={() => open(p, offMain + before + i)}
+                          aria-label={`Ampliar: ${g.alt}`}
+                        >
+                          <img src={g.src} alt={g.alt} width={g.w} height={g.h} loading="lazy" decoding="async" draggable={false} />
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
 
               {nStory > 0 && (
                 <>

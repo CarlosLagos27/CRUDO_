@@ -1,10 +1,8 @@
-/** Clip de la marca, redibujado en SVG a partir del kit (reemplazar por el SVG oficial cuando exista). */
-export function Clip({ size = 22, color = 'currentColor', stroke = 2.4 }: { size?: number; color?: string; stroke?: number }) {
+/** Clip de la marca, calcado del logo del kit (reemplazar por el SVG oficial cuando exista). `stroke` en unidades de un lienzo de 24. */
+export function Clip({ size = 22, color = 'currentColor', stroke = 1.6 }: { size?: number; color?: string; stroke?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <g transform="translate(24 0) scale(-1 1)">
-        <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" />
-      </g>
+    <svg width={size} height={size} viewBox="521 542 882 882" fill="none" stroke={color} strokeWidth={(stroke * 882) / 24} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M708 836L894 650C937 607 994 584 1055 584C1191 584 1305 697 1305 834C1305 896 1282 953 1240 995L905 1330C875 1360 836 1382 793 1382C697 1382 619 1296 619 1199C619 1156 635 1118 665 1088L998 753C1015 736 1038 727 1062 727C1117 727 1162 770 1162 825C1162 850 1153 873 1135 890L851 1176" />
     </svg>
   );
 }

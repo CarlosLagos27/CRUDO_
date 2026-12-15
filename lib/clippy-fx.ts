@@ -1,6 +1,6 @@
 /** Efectos de Clippy: confeti, nubes de polvo al aterrizar y sonidos sintetizados (sin archivos de audio). */
 
-const DEFAULT_COLORS = ['#a33b21', '#faf8d6', '#b1d1e1', '#f2b9a6', '#ebf263', '#111111', '#fff'];
+const DEFAULT_COLORS = ['#480a0b', '#faf8d6', '#b1d1e1', '#ebf263', '#111111', '#fff'];
 
 export const reducedMotion = () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

@@ -493,68 +493,49 @@
         "src": "/proyectos/malcriada/04.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Torta de zanahoria con bebida roja frente a la ventana"
+        "alt": "Porción de torta de zanahoria con naranja deshidratada"
       },
       {
         "src": "/proyectos/malcriada/05.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Porción de torta de zanahoria con naranja deshidratada"
+        "alt": "Bebida roja con rodaja de naranja"
       },
       {
         "src": "/proyectos/malcriada/06.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Bebida roja con rodaja de naranja"
+        "alt": "Café con leche y bebida con naranja"
       },
       {
         "src": "/proyectos/malcriada/07.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Café con leche y bebida con naranja"
+        "alt": "Pared del local con ilustración y frase"
       },
       {
         "src": "/proyectos/malcriada/08.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Pared del local con ilustración y frase"
+        "alt": "Torta de zanahoria de frente"
       },
       {
         "src": "/proyectos/malcriada/09.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Torta de zanahoria de frente"
+        "alt": "Persona sonriendo junto a la ventana con su torta"
       },
       {
         "src": "/proyectos/malcriada/10.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Persona sonriendo junto a la ventana con su torta"
+        "alt": "Persona en el local con torta y bebida"
       },
       {
         "src": "/proyectos/malcriada/11.webp",
         "w": 844,
         "h": 1500,
-        "alt": "Persona en el local con torta y bebida"
-      },
-      {
-        "src": "/proyectos/malcriada/12.webp",
-        "w": 844,
-        "h": 1500,
-        "alt": "Persona disfrutando de la torta con un café helado"
-      },
-      {
-        "src": "/proyectos/malcriada/13.webp",
-        "w": 844,
-        "h": 1500,
         "alt": "Torta de zanahoria sobre la barra"
-      },
-      {
-        "src": "/proyectos/malcriada/14.webp",
-        "w": 1500,
-        "h": 844,
-        "alt": "Mesa del local con pared pintada",
-        "group": "wide"
       }
     ],
     "cover": {
@@ -596,6 +577,79 @@
         "w": 1080,
         "h": 1081,
         "alt": "Isotipo en blanco sobre azul marino"
+      },
+      {
+        "src": "/proyectos/da-vinci/06.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel de tips bucodentales, lámina 1 de 6"
+      },
+      {
+        "src": "/proyectos/da-vinci/07.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel de tips bucodentales, lámina 2 de 6"
+      },
+      {
+        "src": "/proyectos/da-vinci/08.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel de tips bucodentales, lámina 3 de 6"
+      },
+      {
+        "src": "/proyectos/da-vinci/09.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel de tips bucodentales, lámina 4 de 6"
+      },
+      {
+        "src": "/proyectos/da-vinci/10.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel de tips bucodentales, lámina 5 de 6"
+      },
+      {
+        "src": "/proyectos/da-vinci/11.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel de tips bucodentales, lámina 6 de 6"
+      },
+      {
+        "src": "/proyectos/da-vinci/12.webp",
+        "w": 1500,
+        "h": 786,
+        "alt": "Post de Platanazo y Fresita en la clínica, lámina 1 de 2"
+      },
+      {
+        "src": "/proyectos/da-vinci/13.webp",
+        "w": 1500,
+        "h": 786,
+        "alt": "Post de Platanazo y Fresita en la clínica, lámina 2 de 2"
+      },
+      {
+        "src": "/proyectos/da-vinci/14.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel informativo de la clínica, lámina 1 de 3"
+      },
+      {
+        "src": "/proyectos/da-vinci/15.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel informativo de la clínica, lámina 2 de 3"
+      },
+      {
+        "src": "/proyectos/da-vinci/16.webp",
+        "w": 1200,
+        "h": 1500,
+        "alt": "Carrusel informativo de la clínica, lámina 3 de 3"
+      },
+      {
+        "src": "/proyectos/da-vinci/17.webp",
+        "w": 844,
+        "h": 1500,
+        "alt": "Historia de Instagram: Platanazo y Fresita sin turno",
+        "group": "stories"
       }
     ],
     "cover": {
@@ -603,6 +657,9 @@
       "w": 1080,
       "h": 1080,
       "alt": "Logo de Clínica Dental Da Vinci en blanco sobre azul marino"
+    },
+    "video": {
+      "src": "/proyectos/da-vinci/reel.mp4"
     }
   },
   "anma": {

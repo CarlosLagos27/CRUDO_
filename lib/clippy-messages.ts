@@ -1,11 +1,11 @@
 /**
- * Mensajes de Clippy. Se agrupan por situación (clave de SAY); los de cada producto y pieza tienen su propio grupo.
+ * Mensajes de Clipsy. Se agrupan por situación (clave de SAY); los de cada producto y pieza tienen su propio grupo.
  * Los textos son editables: voseo, con tildes y sin foco en género.
  */
 
 export const SAY: Record<string, string[]> = {
   // llegada a cada tipo de sección
-  wave: ['¡Hola! Soy Clippy.', '¡Te damos la bienvenida a Crudo_!', 'Tus ideas, en su estado más crudo.', '¿Tenés una idea en crudo?', 'Dale, bajá un poquito.'],
+  wave: ['¡Hola! Soy Clipsy.', '¡Te damos la bienvenida a Crudo_!', 'Tus ideas, en su estado más crudo.', '¿Tenés una idea en crudo?', 'Dale, bajá un poquito.'],
   read: ['Dos países, una agencia.', 'Así nació Crudo_.', 'Esta parte me la sé de memoria.', 'Seguí leyendo, que se pone bueno.'],
   hop: ['Todo empieza en crudo.', '¡Me encanta esta parte!', 'Esto recién empieza.', '¡Qué buena onda este lugar!'],
   team: ['¡Qué equipo!', 'Deslizá para conocer al equipo.', 'ARG // COL: una mezcla perfecta.', 'Tres cabezas piensan mejor que una.'],
@@ -38,7 +38,7 @@ export const SAY: Record<string, string[]> = {
   bottom: ['Llegamos al final.', 'Me siento un ratito.'],
 
   // saludos
-  hello: ['¡Hola! Soy Clippy.'],
+  hello: ['¡Hola! Soy Clipsy.'],
   greet_morning: ['¡Buen día! Qué lindo arrancar con una idea.', '¡Buen día! ¿Café y proyectos?'],
   greet_afternoon: ['¡Buenas tardes! ¿Cómo viene la jornada?', '¡Buenas tardes! Es buen momento para una idea.'],
   greet_night: ['¡Buenas noches! A esta hora salen las mejores ideas.', '¡Buenas noches! ¿No es tarde para estar acá?'],
@@ -116,7 +116,7 @@ export const SAY_MC: Record<string, string[]> = {
   'svc:1': ['De la idea en crudo a una identidad.', 'Branding, packaging, merch... ¡y mucho más!', 'Valeria lo convierte en imágenes.'],
   'svc:2': ['Lo que tu marca cuenta, en movimiento.', 'Video, fotos y cobertura de eventos.', 'Luz lo dirige y lo edita.'],
   'svc:3': ['Armamos el pack con lo que necesites.', 'Combiná servicios de las tres áreas.', 'Cada proyecto es único, y su precio también.'],
-  'tienda-digitales': ['Ebooks para vivir de las redes.', 'Guía y planner, o los dos con 50% off.', '¿Community Manager desde casa? ¡Se puede!', 'El combo sale $30.000.'],
+  'tienda-digitales': ['Ebooks para vivir de las redes.', 'Guía y planner, o los dos en un kit.', '¿Community Manager desde casa? ¡Se puede!', 'El kit sale USD 25.'],
   'tienda-servicios': ['Tocá las cartas para darles vuelta.', 'Cada servicio tiene su detalle atrás.', 'Pedinos tu presupuesto, sin compromiso.'],
   'septiembre:libreta': ['Rosas en relieve, ¡qué elegancia!', 'Una libreta bordó para anotar de todo.'],
   'septiembre:sudoku': ['The Sudoku: nivel 1, a pensar un rato.', 'Lápiz en mano, que arranca el nivel 1.'],

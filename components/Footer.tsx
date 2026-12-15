@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Typed } from '@/components/Brand';
-import { INSTAGRAM, MAIL, NAV, TIKTOK } from '@/lib/data';
+import { INSTAGRAM, MAIL, NAV, PHONE_TEL, TIKTOK, WHATSAPP } from '@/lib/data';
 
 export default function Footer({ dark = false }: { dark?: boolean }) {
   return (
@@ -16,6 +16,8 @@ export default function Footer({ dark = false }: { dark?: boolean }) {
             <a href={INSTAGRAM}>Instagram</a>
             <a href={TIKTOK}>TikTok</a>
             <a href={`mailto:${MAIL}`}>Mail</a>
+            <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href={PHONE_TEL}>Llamar</a>
           </div>
         </div>
         <div className="footer__word" aria-hidden="true">

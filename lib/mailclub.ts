@@ -67,9 +67,9 @@ export const EDITIONS: Edition[] = [
     tema: 'Misterio',
     lema: 'Cuervos, castillos y un cuento por leer.',
     desc: 'Una edición de noche cerrada: un cuento que se lee con la luz tenue, una carta cifrada que hay que descifrar y stickers de criaturas que salen cuando oscurece.',
-    bg: '#0e0e10',
-    ink: '#ebe6dd',
-    accent: '#e0452a',
+    bg: '#480a0b',
+    ink: '#faf8d6',
+    accent: '#b1d1e1',
     ticker: ['Misterio', 'Carta cifrada', 'El hijo del vampiro', 'Cuervos', 'Edición 02'],
     layers: MEDIA.octubre.layers,
     pieces: build('octubre', [
